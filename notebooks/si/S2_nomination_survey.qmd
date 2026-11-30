@@ -1,9 +1,9 @@
 ---
 title: "S2 · Peer-nomination survey"
 code-links:
-  - text: Jupyter notebook on GitHub
+  - text: View Jupyter notebook on GitHub
     icon: journal-code
-    href: S2_nomination_survey.ipynb
+    href: https://github.com/melanieoyarzun/friendship-hierarchy/blob/main/notebooks/si/S2_nomination_survey.ipynb
   - text: "S2_nomination_survey.R"
     icon: file-code
     href: https://github.com/melanieoyarzun/friendship-hierarchy/blob/main/code/si/S2_nomination_survey.R

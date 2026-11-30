@@ -1,9 +1,9 @@
 ---
 title: "4 · Figure 2: classroom networks"
 code-links:
-  - text: Download Jupyter notebook
+  - text: View Jupyter notebook on GitHub
     icon: journal-code
-    href: 04_figure2_classroom_networks.ipynb
+    href: https://github.com/melanieoyarzun/friendship-hierarchy/blob/main/notebooks/main/04_figure2_classroom_networks.ipynb
   - text: R analysis source
     icon: file-code
     href: https://github.com/melanieoyarzun/friendship-hierarchy/blob/main/code/04_figure2_sociograms.R

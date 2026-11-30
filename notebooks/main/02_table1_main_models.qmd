@@ -1,9 +1,9 @@
 ---
 title: "2 · Table 1: main models"
 code-links:
-  - text: Download Jupyter notebook
+  - text: View Jupyter notebook on GitHub
     icon: journal-code
-    href: 02_table1_main_models.ipynb
+    href: https://github.com/melanieoyarzun/friendship-hierarchy/blob/main/notebooks/main/02_table1_main_models.ipynb
   - text: R analysis source
     icon: file-code
     href: https://github.com/melanieoyarzun/friendship-hierarchy/blob/main/code/02_table1.R

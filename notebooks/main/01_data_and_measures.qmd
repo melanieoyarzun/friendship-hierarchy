@@ -1,9 +1,9 @@
 ---
 title: "1 · Data and measures"
 code-links:
-  - text: Download Jupyter notebook
+  - text: View Jupyter notebook on GitHub
     icon: journal-code
-    href: 01_data_and_measures.ipynb
+    href: https://github.com/melanieoyarzun/friendship-hierarchy/blob/main/notebooks/main/01_data_and_measures.ipynb
 ---
 
 ```{r setup}

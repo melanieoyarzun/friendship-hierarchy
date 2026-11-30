@@ -1,9 +1,9 @@
 ---
 title: "S1 · Study design and data description"
 code-links:
-  - text: Jupyter notebook on GitHub
+  - text: View Jupyter notebook on GitHub
     icon: journal-code
-    href: S1_study_design.ipynb
+    href: https://github.com/melanieoyarzun/friendship-hierarchy/blob/main/notebooks/si/S1_study_design.ipynb
   - text: "S1_study_design.R"
     icon: file-code
     href: https://github.com/melanieoyarzun/friendship-hierarchy/blob/main/code/si/S1_study_design.R

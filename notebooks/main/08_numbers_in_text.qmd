@@ -1,9 +1,9 @@
 ---
 title: "6 · Numbers in the main text"
 code-links:
-  - text: Download Jupyter notebook
+  - text: View Jupyter notebook on GitHub
     icon: journal-code
-    href: 08_numbers_in_text.ipynb
+    href: https://github.com/melanieoyarzun/friendship-hierarchy/blob/main/notebooks/main/08_numbers_in_text.ipynb
   - text: R analysis source
     icon: file-code
     href: https://github.com/melanieoyarzun/friendship-hierarchy/blob/main/code/06_numbers_in_text.R

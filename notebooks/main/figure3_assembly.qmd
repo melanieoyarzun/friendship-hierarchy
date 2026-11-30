@@ -1,9 +1,9 @@
 ---
 title: "Complete Figure 3"
 code-links:
-  - text: Download Jupyter notebook
+  - text: View Jupyter notebook on GitHub
     icon: journal-code
-    href: figure3_assembly.ipynb
+    href: https://github.com/melanieoyarzun/friendship-hierarchy/blob/main/notebooks/main/figure3_assembly.ipynb
 ---
 
 ```{r setup}

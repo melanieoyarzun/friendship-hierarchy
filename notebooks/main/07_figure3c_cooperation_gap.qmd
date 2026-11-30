@@ -1,9 +1,9 @@
 ---
 title: "C · Cooperation GAP"
 code-links:
-  - text: Download Jupyter notebook
+  - text: View Jupyter notebook on GitHub
     icon: journal-code
-    href: 07_figure3c_cooperation_gap.ipynb
+    href: https://github.com/melanieoyarzun/friendship-hierarchy/blob/main/notebooks/main/07_figure3c_cooperation_gap.ipynb
   - text: R analysis source
     icon: file-code
     href: https://github.com/melanieoyarzun/friendship-hierarchy/blob/main/code/05_figure3_cooperation.R
